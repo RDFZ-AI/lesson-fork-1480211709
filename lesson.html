@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>大观园 · 水墨卧游</title></head>
+<body><p id="status">正在载入大观园……</p>
+<script>
+(async function () {
+  try {
+    const entry = new URL('lesson.html', location.href);
+    const response = await fetch(new URL('index.html', entry));
+    if (!response.ok) throw new Error('页面读取失败');
+    const original = await response.text();
+    const base = document.createElement('base');
+    base.href = new URL('honglou/public/', entry).href;
+    const page = original.replace(/<head\b[^>]*>/i, function (head) {
+      return head + base.outerHTML;
+    });
+    document.open();
+    document.write(page);
+    document.close();
+  } catch (error) {
+    document.getElementById('status').textContent = '课件载入失败，请重新打开页面。';
+  }
+})();
+</script></body>
+</html>
