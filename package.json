@@ -9,13 +9,10 @@
     "node": ">=20"
   },
   "scripts": {
-    "dev": "vite",
-    "build": "tsc -b --noEmit && vite build",
-    "build:single": "tsc -b --noEmit && vite build --mode single",
-    "preview": "vite preview",
-    "typecheck": "tsc -b --noEmit",
-    "lint": "eslint .",
-    "format": "prettier --write \"src/**/*.{ts,tsx,css}\" \"*.{json,ts,md}\""
+    "dev": "vite honglou --config honglou/vite.config.ts",
+    "build": "tsc -b honglou --noEmit && vite build honglou --config honglou/vite.config.ts",
+    "preview": "vite preview honglou --config honglou/vite.config.ts",
+    "typecheck": "tsc -b honglou --noEmit"
   },
   "dependencies": {
     "clsx": "^2.1.1",
