@@ -11,9 +11,9 @@ export function MapView({ onEnter }: Props) {
   const [hover, setHover] = useState<string | null>(null)
 
   return (
-    <div className="flex h-full flex-col items-center justify-center px-4 py-6">
+    <div className="flex min-h-full flex-col items-center justify-center px-4 py-6">
       <header className="mb-3 flex items-center gap-3">
-        <span className="seal-badge h-7 w-7 text-sm">園</span>
+        <span className="seal seal-badge h-7 w-7 text-sm">園</span>
         <h1 className="text-lg tracking-[0.3em] text-ink">大观园 · 卧游</h1>
       </header>
       <p className="mb-4 text-[11px] tracking-[0.25em] text-ink-mute">点图上任一处 · 入园细看</p>
@@ -47,7 +47,7 @@ export function MapView({ onEnter }: Props) {
       </div>
 
       <footer className="mt-5 text-[10.5px] tracking-[0.2em] text-ink-faint">
-        建园前 1–15 回　·　园中岁月 16–104 回　·　人去楼空 105–120 回
+        建园前 1–15 回 · 园中岁月 16–104 回 · 人去楼空 105–120 回
       </footer>
     </div>
   )

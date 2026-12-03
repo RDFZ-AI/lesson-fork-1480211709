@@ -22,7 +22,7 @@ jobs:
         with:
           node-version: 20
           cache: pnpm
-          cache-dependency-path: honglou/pnpm-lock.yaml
+          cache-dependency-path: pnpm-lock.yaml
       - run: pnpm install --frozen-lockfile
       - run: pnpm typecheck
       - run: pnpm lint

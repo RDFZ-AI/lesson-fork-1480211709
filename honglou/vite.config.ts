@@ -1,4 +1,4 @@
-import { defineConfig } from 'vite'
+import { defineConfig, type PluginOption } from 'vite'
 import react from '@vitejs/plugin-react'
 
 // 两种产物：
@@ -7,11 +7,10 @@ import react from '@vitejs/plugin-react'
 //   单文件模式依赖 vite-plugin-singlefile，未安装时会降级为普通构建。
 export default defineConfig(async ({ mode }) => {
   const single = mode === 'single'
-  const plugins = [react()]
+  const plugins: PluginOption[] = [react()]
 
   if (single) {
     try {
-      // @ts-expect-error 可选依赖
       const { viteSingleFile } = await import('vite-plugin-singlefile')
       plugins.push(viteSingleFile())
     } catch {

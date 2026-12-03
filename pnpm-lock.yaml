@@ -6,7 +6,9 @@ settings:
 
 importers:
 
-  .:
+  .: {}
+
+  honglou:
     dependencies:
       clsx:
         specifier: ^2.1.1

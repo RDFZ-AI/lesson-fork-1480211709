@@ -79,7 +79,7 @@ export function GardenView({ scene, onBack }: Props) {
           ‹ 全园
         </button>
         <div className="text-right">
-          <div className="text-sm tracking-[0.2em] text-ink">{scene.name}</div>
+          <div id="title" className="text-sm tracking-[0.2em] text-ink">{scene.name}</div>
           <div className="mt-0.5 text-[10.5px] tracking-[0.15em] text-ink-mute">{scene.sub}</div>
         </div>
       </header>
